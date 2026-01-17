@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Tabi - Window Exporter",
+  "version": "1.0.0",
+  "description": "Export all tab URLs from the current window to a text file",
+  "permissions": ["tabs", "downloads", "contextMenus"],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "action": {
+    "default_title": "Export Tab URLs"
+  }
+}
